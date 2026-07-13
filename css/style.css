@@ -18,7 +18,8 @@
   padding: 12px;
 }
 
-.logo img {
+.logo {
+  flex-shrink: 0;
   width: 120px;
   height: auto;
 }
